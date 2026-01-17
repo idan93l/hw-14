@@ -1,0 +1,9 @@
+---
+- name: Create /tmp/test1 file with Hello world
+  ansible.builtin.copy:
+    dest: /tmp/test1
+    content: "Hello world!\n"
+    owner: root
+    group: root
+    mode: '0644'
+  become: true

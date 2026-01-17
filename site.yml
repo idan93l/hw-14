@@ -1,0 +1,8 @@
+---
+- name: Apply common configuration
+  hosts: servers
+  become: true
+  roles:
+    - common
+    - test1
+    - test2

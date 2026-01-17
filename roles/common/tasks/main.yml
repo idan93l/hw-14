@@ -1,0 +1,8 @@
+---
+- name: Install vim and zip
+  ansible.builtin.package:
+    name:
+      - vim
+      - zip
+    state: present
+  become: true

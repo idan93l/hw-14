@@ -1,0 +1,2 @@
+[servers]
+ansible ansible_host=ec2-54-164-5-54.compute-1.amazonaws.com ansible_user=ec2-user ansible_ssh_private_key_file=~/.ssh/1910.pem
